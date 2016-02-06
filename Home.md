@@ -1,5 +1,6 @@
 Welcome to the GasparCG-PowerShell wiki!
-Introduction to automating CasparCG with Windows Powershell
+This project contains PowerShell utilities, Modules and advice to help automate CasparCG with Windows PowerShell
+Introduction to automating CasparCG with Windows Powershell.
 
 Two things you need to get started.
 
