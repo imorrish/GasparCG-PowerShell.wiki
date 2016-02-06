@@ -9,7 +9,12 @@ Two things you need to get started.
 You can then connect to a CasparCG server using these simple commands in a PowerShell window"
 
 `add-type -path 'C:\Users\Imorrish\Documents\WindowsPowerShell\CasparCGNETConnector.dll' `
+
 `$casparcg = new-object "CasparCGNETConnector.CasparCGConnection"`
+
 `$casparcg.connect("videopc",5250) `
+
 `$casparcg.sendCommand("play 1-1 ARISE_HeyO")`
+
 `$casparcg.close()`
+
