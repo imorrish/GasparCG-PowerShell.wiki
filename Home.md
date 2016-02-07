@@ -1,11 +1,12 @@
 Welcome to the GasparCG-PowerShell wiki!
-This project contains PowerShell utilities, Modules and advice to help automate CasparCG with Windows PowerShell
+This project contains PowerShell utilities, Modules and advice to help automate CasparCG with Windows PowerShell.
+
 Introduction to automating CasparCG with Windows Powershell.
 
 Two things you need to get started.
 
 1. Enable running of .PS1 script files. To do this, from the Start menu type _Powershell_, right click on the result and "Run As Administrator". Then type _Set-ExecutionPolicy RemoteSigned_
-2. Download CasparCGNetConnector files from https://github.com/mcdikki/CasparCGNetConnector/tree/master/CasparCGNETConnector/bin/Release and place them in your \Documents\WindowsPowerShell directory
+2. Download the 3 CasparCGNetConnector files from https://github.com/mcdikki/CasparCGNetConnector/tree/master/CasparCGNETConnector/bin/Release and place them in your \Documents\WindowsPowerShell directory (don't forget to un-block them)
 
 You can then connect to a CasparCG server using these simple commands in a PowerShell window"
 
@@ -19,3 +20,7 @@ You can then connect to a CasparCG server using these simple commands in a Power
 
 `$casparcg.close()`
 
+Next, create a CasparCG folder in your Documents\WindowsPowerShell\Modules directory and place the psm1 and psd1 files from this project there.
+Run PowerShell ISE and type `Import-Module CasparCG`
+Try typing New-Command and you should see the type ahead and parameter hint.
+See the wiki for more details.
