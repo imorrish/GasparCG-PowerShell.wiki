@@ -2,6 +2,8 @@ Welcome to the GasparCG-PowerShell wiki!
 This project contains PowerShell utilities, Modules and advice to help automate CasparCG with Windows PowerShell.
 
 Introduction to automating CasparCG with Windows Powershell.
+The following screen shot shows the PowerShell Integrated Scripting Environment (ISE) with a script that extracts the thumbnail of a video from the server and displays it in a dialog box.
+![Thumbnail image of video file from CasparCG server](https://github.com/imorrish/GasparCG-PowerShell/blob/master/Samples/Thumbnail.PNG)
 
 Two things you need to get started.
 
