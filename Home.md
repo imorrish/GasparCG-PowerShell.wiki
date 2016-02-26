@@ -1,14 +1,15 @@
 Welcome to the GasparCG-PowerShell wiki!
-This project contains PowerShell utilities, Modules and advice to help automate CasparCG with Windows PowerShell.
+This project contains PowerShell utilities, Modules and advice to help with Broadcast Automation using Windows PowerShell. Currently I'm automating CasparCG, Blackmagic ATEM and Hyperdeck with Windows PowerShell.
 
 Introduction to automating CasparCG with Windows Powershell.
 The following screen shot shows the PowerShell Integrated Scripting Environment (ISE) with a script that extracts the thumbnail of a video from the server and displays it in a dialog box.
 ![Thumbnail image of video file from CasparCG server](https://github.com/imorrish/GasparCG-PowerShell/blob/master/Samples/Thumbnail.PNG)
 
-Two things you need to get started.
-
-1. Enable running of .PS1 script files. To do this, from the Start menu type _Powershell_, right click on the result and "Run As Administrator". Then type _Set-ExecutionPolicy RemoteSigned_
-2. Download the 3 CasparCGNetConnector files from https://github.com/mcdikki/CasparCGNetConnector/tree/master/CasparCGNETConnector/bin/Release and place them in your \Documents\WindowsPowerShell directory (don't forget to un-block them)
+Three things you need to get started.
+1. Windows 7,8.1 or 10 (or server 2008R2, 2012, 2012R2 with ISE feature enabled). PowerShell is included with windows. 
+If you have not heard of PowerShell then check out https://en.wikipedia.org/wiki/Windows_PowerShell
+2. Enable running of .PS1 script files. To do this, from the Start menu type _Powershell_, right click on the result and "Run As Administrator". Then type _Set-ExecutionPolicy RemoteSigned_
+3. Download the 3 CasparCGNetConnector files from https://github.com/mcdikki/CasparCGNetConnector/tree/master/CasparCGNETConnector/bin/Release and place them in your \Documents\WindowsPowerShell directory (don't forget to un-block them)
 
 You can then connect to a CasparCG server using these simple commands in a PowerShell window"
 
