@@ -2,7 +2,7 @@ Welcome to the GasparCG-PowerShell wiki!
 This project contains PowerShell utilities, Modules and advice to help with Broadcast Automation using Windows PowerShell. Currently I'm automating CasparCG, Blackmagic ATEM and Hyperdeck with Windows PowerShell.
 
 Why PowerShell? It is included in all modern versions of Windows (desktop and servers). It is built on Microsoft.Net so it can pretty much automate any modern Windows system/application and provides backward compatibility for older Com+ model. Microsoft is investing heaps into PowerShell for automation and it is currently up to version 5.0.
-There are thousands of great examples on the web to learn PowerShell and server communities providing support and script libraries. If you have not heard of PowerShell then check out https://en.wikipedia.org/wiki/Windows_PowerShell
+There are thousands of great examples on the web to learn PowerShell and several communities providing support and script libraries. If you have not heard of PowerShell then check out https://en.wikipedia.org/wiki/Windows_PowerShell
 
 Introduction to automating CasparCG with Windows Powershell.
 The following screen shot shows the PowerShell Integrated Scripting Environment (ISE) with a script that extracts the thumbnail of a video from the CG server and displays it in a dialog box.
